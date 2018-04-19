@@ -6,3 +6,4 @@ Contents (also on the right sidebar):
 1.  [Installation](1-~-Installation)
 2.  [Training-and-configuration](2-~-Training-and-configuration)
 3.  [Visualization-and-evaluation](3-~-Visualization-and-evaluation)
+4.  [Modules](4-~-Modules)

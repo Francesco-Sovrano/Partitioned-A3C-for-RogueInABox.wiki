@@ -11,7 +11,7 @@ Training progress is automatically saved at a configurable interval.
 
 # Configuration
 
-The file `A3C/options.py` provide all the hyper-parameters values, which can be set to any value.
+The file `A3C/options.py` provides all the hyper-parameters values, which can be set to any value.
 Of particular note:
 * `state_generator`: state generator to be used
 * `reward_generator`: reward generator to be used

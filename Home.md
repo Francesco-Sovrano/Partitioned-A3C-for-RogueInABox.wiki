@@ -2,4 +2,7 @@ This is the source code of the paper [Crawling in Rogue's dungeons with (partiti
 
 The repository contains both the partitioned A3C agent code as well as the refactoring of the [Rogueinabox](https://github.com/rogueinabox/rogueinabox) library.
 
-Please see the sidebar on the right for more details.
+Contents (also on the right sidebar):
+1.  [Installation](1-~-Installation)
+2.  [Training-and-configuration](2-~-Training-and-configuration)
+3.  [Visualization-and-evaluation](3-~-Visualization-and-evaluation)
